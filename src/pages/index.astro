@@ -52,11 +52,11 @@ const socios = [
         </p>
 
         <div class="mt-12 flex flex-col sm:flex-row gap-4 fade-up fade-up-delay-3">
-          <a href="/contato" class="inline-flex items-center justify-center gap-2 px-8 py-4 text-base font-medium text-ink bg-gold hover:bg-gold-soft transition-colors rounded-full">
+          <a href="/contato/" class="inline-flex items-center justify-center gap-2 px-8 py-4 text-base font-medium text-ink bg-gold hover:bg-gold-soft transition-colors rounded-full">
             Conversar com um sócio
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
           </a>
-          <a href="/servicos" class="inline-flex items-center justify-center gap-2 px-8 py-4 text-base font-medium text-cream border border-cream/20 hover:border-cream/50 transition-colors rounded-full">
+          <a href="/servicos/" class="inline-flex items-center justify-center gap-2 px-8 py-4 text-base font-medium text-cream border border-cream/20 hover:border-cream/50 transition-colors rounded-full">
             Ver serviços
           </a>
         </div>
@@ -157,7 +157,7 @@ const socios = [
             Serviços que dão <em class="italic text-gold">liberdade</em> ao seu tempo.
           </h2>
         </div>
-        <a href="/servicos" class="inline-flex items-center gap-2 text-sm font-medium text-ink hover:text-gold transition-colors">
+        <a href="/servicos/" class="inline-flex items-center gap-2 text-sm font-medium text-ink hover:text-gold transition-colors">
           Ver todos os serviços
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </a>
@@ -168,7 +168,7 @@ const socios = [
           <ServiceCard
             title={s.titulo}
             description={s.resumo}
-            href={`/servicos/${s.slug}`}
+            href={`/servicos/${s.slug}/`}
             icon={s.icon}
             index={i}
             class={i === servicos.length - 1 && servicos.length % 3 === 1 ? "lg:col-start-2" : ""}
@@ -218,7 +218,7 @@ const socios = [
           Atendimento direto com um dos sócios. Sem intermediários, sem fórmulas prontas — entendemos seu contexto antes de propor solução.
         </p>
         <div class="mt-10 flex flex-col sm:flex-row gap-4">
-          <a href="/contato" class="inline-flex items-center justify-center gap-2 px-8 py-4 text-base font-medium text-ink bg-gold hover:bg-gold-soft transition-colors rounded-full">
+          <a href="/contato/" class="inline-flex items-center justify-center gap-2 px-8 py-4 text-base font-medium text-ink bg-gold hover:bg-gold-soft transition-colors rounded-full">
             Agendar uma conversa
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
           </a>

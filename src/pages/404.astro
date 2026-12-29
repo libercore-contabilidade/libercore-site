@@ -1,0 +1,24 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout
+  title="Página não encontrada — LiberCore Contabilidade"
+  description="O endereço não existe ou mudou. Veja os serviços da LiberCore ou fale com a nossa equipe."
+  naoIndexar
+>
+  <section class="bg-ink text-cream py-24 lg:py-32">
+    <div class="max-w-5xl mx-auto px-6 lg:px-10">
+      <span class="eyebrow">Erro 404</span>
+      <h1 class="mt-8 text-5xl md:text-6xl font-display max-w-3xl leading-[1.05]">Página não encontrada</h1>
+      <p class="mt-8 max-w-2xl text-lg text-cream/70 leading-relaxed">
+        O endereço não existe ou mudou. Escolha por onde continuar.
+      </p>
+      <div class="mt-12 flex flex-col sm:flex-row gap-4">
+        <a href="/" class="inline-flex items-center justify-center px-8 py-4 text-base font-medium text-ink bg-gold hover:bg-gold-soft transition-colors rounded-full">Ir para o início</a>
+        <a href="/servicos/" class="inline-flex items-center justify-center px-8 py-4 text-base font-medium text-cream border border-cream/20 hover:border-cream/50 transition-colors rounded-full">Ver serviços</a>
+        <a href="/contato/" class="inline-flex items-center justify-center px-8 py-4 text-base font-medium text-cream border border-cream/20 hover:border-cream/50 transition-colors rounded-full">Fale conosco</a>
+      </div>
+    </div>
+  </section>
+</Layout>

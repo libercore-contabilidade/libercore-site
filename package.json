@@ -8,6 +8,7 @@
     "start": "astro dev",
     "build": "astro build",
     "preview": "astro preview --host 0.0.0.0 --port 4321",
+    "verificar": "node scripts/verificar-site.mjs",
     "astro": "astro"
   },
   "dependencies": {

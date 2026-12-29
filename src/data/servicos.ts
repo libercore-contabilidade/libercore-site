@@ -147,7 +147,7 @@ export const servicos: Servico[] = [
         { titulo: "Aviso antes de vencer", texto: "Para os clientes da LiberCore, acompanhamos a validade e cuidamos da renovação." },
       ],
       cta: "Solicitar certificado",
-      href: "/contato",
+      href: "/contato/",
     },
   },
 ];

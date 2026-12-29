@@ -1,0 +1,5 @@
+# Todos os robôs podem ler o site, inclusive os de busca com IA.
+User-agent: *
+Allow: /
+
+Sitemap: https://contalibercore.com/sitemap-index.xml
