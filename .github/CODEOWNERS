@@ -1,0 +1,11 @@
+# Quem precisa aprovar cada arquivo. Vale a última linha que combinar.
+# Só trava o merge depois que a proteção da main exigir a aprovação dos donos do código.
+
+# Padrão: aprovação do Rodrigo (textos, serviços, artigos, dados dos sócios, privacidade, dependências, CI e estas regras).
+* @rodrigomarquessan-svg
+
+# Mudança técnica, sem aprovação: imagens, robots.txt, visual e página de erro.
+/public/images/
+/public/robots.txt
+/src/styles/
+/src/pages/404.astro
